@@ -185,8 +185,29 @@ footer{
   }
 }
 @media(max-width:700px){
+    .title h3{
+    font-size: 40px;
+    }
+    .title h1{
+        font-size: 170px;
+    }
+    .title h2{
+        font-size: 40px;
+        margin-top: -170px;
+        margin-left: -190px;
+    }
     footer{
-        width: 90%;
-        margin: auto;
+        display: inline;
+    text-align: center;    
+    }
+    .box_types{
+        flex-direction: column;    
+        gap: 30px;
+        display: flex;
+    }
+    .types_block {
+    width: 60%;
+    max-width: 300px;
+    margin: 0 auto;             /* каждый блок по центру */
     }
 }
