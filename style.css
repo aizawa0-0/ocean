@@ -152,3 +152,41 @@ footer{
     font-size: 14px;
     color: rgb(171, 159, 255);
 }
+@media(max-width:1400px){
+    .box_types{
+        width: 80%;
+    }
+}
+@media(max-width:1100px){
+    .box_types{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+        gap: 30px;
+    }
+    .box_types .types_block:nth-child(3) {
+        grid-column: 1 / -1;   /* занимает обе колонки */
+    }
+}
+@media(max-width:1000px){
+    .box_counter {
+    width: 50% ;
+    max-width: 600px;
+    padding: 20px 30px;
+    flex-direction: column;    
+    gap: 20px;                  
+    text-align: center;
+  }
+
+  .counter_block {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;             /* каждый блок по центру */
+  }
+}
+@media(max-width:700px){
+    footer{
+        width: 90%;
+        margin: auto;
+    }
+}
